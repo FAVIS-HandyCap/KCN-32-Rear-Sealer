@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<CogDisplayColormap>
+  <Version>1.0</Version>
+  <ColorMapPredefined>Height</ColorMapPredefined>
+  <ColorMapLowerRoiLimit>0.288242923628595</ColorMapLowerRoiLimit>
+  <ColorMapUpperRoiLimit>0.395208667124437</ColorMapUpperRoiLimit>
+  <ColorMapLowerClipColor>Black</ColorMapLowerClipColor>
+  <ColorMapUpperClipColor>Black</ColorMapUpperClipColor>
+  <VisiblePixelMaskEnable>True</VisiblePixelMaskEnable>
+  <VisiblePixelMaskColor>#640A0A</VisiblePixelMaskColor>
+</CogDisplayColormap>

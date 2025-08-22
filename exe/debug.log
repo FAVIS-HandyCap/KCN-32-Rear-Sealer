@@ -1,0 +1,47 @@
+[0430/095252.956:INFO:CONSOLE(25)] "Synchronous XMLHttpRequest on the main thread is deprecated because of its detrimental effects to the end user's experience. For more help, check https://xhr.spec.whatwg.org/.", source: http://127.0.0.1:50351/app.f00a2e4dc074ddd4ce4c.js (25)
+[0430/095252.979:INFO:CONSOLE(25)] "App init called", source: http://127.0.0.1:50351/app.f00a2e4dc074ddd4ce4c.js (25)
+[0430/095253.032:INFO:CONSOLE(25)] "CSS pre-load finished in 0.05 seconds", source: http://127.0.0.1:50351/app.f00a2e4dc074ddd4ce4c.js (25)
+[0430/095509.638:INFO:CONSOLE(25)] "Synchronous XMLHttpRequest on the main thread is deprecated because of its detrimental effects to the end user's experience. For more help, check https://xhr.spec.whatwg.org/.", source: http://127.0.0.1:50370/app.f00a2e4dc074ddd4ce4c.js (25)
+[0430/095509.661:INFO:CONSOLE(25)] "App init called", source: http://127.0.0.1:50370/app.f00a2e4dc074ddd4ce4c.js (25)
+[0430/095509.715:INFO:CONSOLE(25)] "CSS pre-load finished in 0.05 seconds", source: http://127.0.0.1:50370/app.f00a2e4dc074ddd4ce4c.js (25)
+[0430/102948.231:INFO:CONSOLE(25)] "Synchronous XMLHttpRequest on the main thread is deprecated because of its detrimental effects to the end user's experience. For more help, check https://xhr.spec.whatwg.org/.", source: http://127.0.0.1:50429/app.f00a2e4dc074ddd4ce4c.js (25)
+[0430/102948.250:INFO:CONSOLE(25)] "App init called", source: http://127.0.0.1:50429/app.f00a2e4dc074ddd4ce4c.js (25)
+[0430/102948.304:INFO:CONSOLE(25)] "CSS pre-load finished in 0.05 seconds", source: http://127.0.0.1:50429/app.f00a2e4dc074ddd4ce4c.js (25)
+[0501/082849.822:ERROR:cache_util_win.cc(21)] Unable to move the cache: ¾Ü¾ø·ÃÎÊ¡£ (0x5)
+[0501/082849.822:ERROR:cache_util.cc(141)] Unable to move cache folder C:\Users\admin\AppData\Local\LMI\GoEmulate\cache\GPUCache to C:\Users\admin\AppData\Local\LMI\GoEmulate\cache\old_GPUCache_000
+[0501/082849.822:ERROR:disk_cache.cc(178)] Unable to create cache
+[0501/082849.822:ERROR:shader_disk_cache.cc(605)] Shader Cache Creation failed: -2
+[0501/082849.837:ERROR:cache_util_win.cc(21)] Unable to move the cache: ¾Ü¾ø·ÃÎÊ¡£ (0x5)
+[0501/082849.837:ERROR:cache_util.cc(141)] Unable to move cache folder C:\Users\admin\AppData\Local\LMI\GoEmulate\cache\GPUCache to C:\Users\admin\AppData\Local\LMI\GoEmulate\cache\old_GPUCache_000
+[0501/082849.837:ERROR:disk_cache.cc(178)] Unable to create cache
+[0501/082849.837:ERROR:shader_disk_cache.cc(605)] Shader Cache Creation failed: -2
+[0501/082849.837:ERROR:cache_util_win.cc(21)] Unable to move the cache: ¾Ü¾ø·ÃÎÊ¡£ (0x5)
+[0501/082849.837:ERROR:cache_util.cc(141)] Unable to move cache folder C:\Users\admin\AppData\Local\LMI\GoEmulate\cache\GPUCache to C:\Users\admin\AppData\Local\LMI\GoEmulate\cache\old_GPUCache_000
+[0501/082849.837:ERROR:disk_cache.cc(178)] Unable to create cache
+[0501/082849.837:ERROR:shader_disk_cache.cc(605)] Shader Cache Creation failed: -2
+[0501/082849.947:ERROR:cache_util_win.cc(21)] Unable to move the cache: ¾Ü¾ø·ÃÎÊ¡£ (0x5)
+[0501/082849.947:ERROR:cache_util.cc(141)] Unable to move cache folder C:\Users\admin\AppData\Local\LMI\GoEmulate\cache\Cache to C:\Users\admin\AppData\Local\LMI\GoEmulate\cache\old_Cache_000
+[0501/082849.947:ERROR:disk_cache.cc(178)] Unable to create cache
+[0501/082849.962:ERROR:cache_util_win.cc(21)] Unable to move the cache: ¾Ü¾ø·ÃÎÊ¡£ (0x5)
+[0501/082849.962:ERROR:cache_util.cc(141)] Unable to move cache folder C:\Users\admin\AppData\Local\LMI\GoEmulate\cache\Cache to C:\Users\admin\AppData\Local\LMI\GoEmulate\cache\old_Cache_000
+[0501/082849.962:ERROR:disk_cache.cc(178)] Unable to create cache
+[0501/082849.978:ERROR:cache_util_win.cc(21)] Unable to move the cache: ¾Ü¾ø·ÃÎÊ¡£ (0x5)
+[0501/082849.978:ERROR:cache_util.cc(141)] Unable to move cache folder C:\Users\admin\AppData\Local\LMI\GoEmulate\cache\Cache to C:\Users\admin\AppData\Local\LMI\GoEmulate\cache\old_Cache_000
+[0501/082849.978:ERROR:disk_cache.cc(178)] Unable to create cache
+[0501/082851.111:INFO:CONSOLE(25)] "Synchronous XMLHttpRequest on the main thread is deprecated because of its detrimental effects to the end user's experience. For more help, check https://xhr.spec.whatwg.org/.", source: http://127.0.0.1:51590/app.f00a2e4dc074ddd4ce4c.js (25)
+[0501/082851.111:INFO:CONSOLE(25)] "Synchronous XMLHttpRequest on the main thread is deprecated because of its detrimental effects to the end user's experience. For more help, check https://xhr.spec.whatwg.org/.", source: http://127.0.0.1:51589/app.f00a2e4dc074ddd4ce4c.js (25)
+[0501/082851.111:INFO:CONSOLE(25)] "Synchronous XMLHttpRequest on the main thread is deprecated because of its detrimental effects to the end user's experience. For more help, check https://xhr.spec.whatwg.org/.", source: http://127.0.0.1:51591/app.f00a2e4dc074ddd4ce4c.js (25)
+[0501/082851.111:INFO:CONSOLE(25)] "Synchronous XMLHttpRequest on the main thread is deprecated because of its detrimental effects to the end user's experience. For more help, check https://xhr.spec.whatwg.org/.", source: http://127.0.0.1:51588/app.f00a2e4dc074ddd4ce4c.js (25)
+[0501/082851.112:ERROR:database.cc(1584)] ReportingAndNEL sqlite error 5, errno 33: database is locked, sql: CREATE TABLE meta(key LONGVARCHAR NOT NULL UNIQUE PRIMARY KEY, value LONGVARCHAR)
+[0501/082851.137:ERROR:database.cc(1584)] ReportingAndNEL sqlite error 5, errno 33: database is locked, sql: PRAGMA auto_vacuum
+[0501/082851.154:INFO:CONSOLE(25)] "App init called", source: http://127.0.0.1:51590/app.f00a2e4dc074ddd4ce4c.js (25)
+[0501/082851.154:INFO:CONSOLE(25)] "App init called", source: http://127.0.0.1:51591/app.f00a2e4dc074ddd4ce4c.js (25)
+[0501/082851.154:INFO:CONSOLE(25)] "App init called", source: http://127.0.0.1:51589/app.f00a2e4dc074ddd4ce4c.js (25)
+[0501/082851.154:INFO:CONSOLE(25)] "App init called", source: http://127.0.0.1:51588/app.f00a2e4dc074ddd4ce4c.js (25)
+[0501/082851.279:INFO:CONSOLE(25)] "CSS pre-load finished in 0.12 seconds", source: http://127.0.0.1:51589/app.f00a2e4dc074ddd4ce4c.js (25)
+[0501/082851.279:INFO:CONSOLE(25)] "CSS pre-load finished in 0.121 seconds", source: http://127.0.0.1:51588/app.f00a2e4dc074ddd4ce4c.js (25)
+[0501/082851.279:INFO:CONSOLE(25)] "CSS pre-load finished in 0.122 seconds", source: http://127.0.0.1:51590/app.f00a2e4dc074ddd4ce4c.js (25)
+[0501/082851.280:INFO:CONSOLE(25)] "CSS pre-load finished in 0.122 seconds", source: http://127.0.0.1:51591/app.f00a2e4dc074ddd4ce4c.js (25)
+[0501/082853.165:WARNING:value_store_frontend.cc(45)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../LOCK: No further details. (ChromeMethodBFE: 15::LockFile::1)
+[0501/082853.165:WARNING:value_store_frontend.cc(45)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../LOCK: No further details. (ChromeMethodBFE: 15::LockFile::1)
+[0501/082853.165:WARNING:value_store_frontend.cc(45)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../LOCK: No further details. (ChromeMethodBFE: 15::LockFile::1)
